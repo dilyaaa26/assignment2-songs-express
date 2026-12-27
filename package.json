@@ -1,0 +1,22 @@
+{
+  "name": "assignment2-nurmaganova",
+  "version": "1.0.0",
+  "description": "REST-style JSON API for Songs built with Express 5 in MVC architecture (Assignment 2)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mvc",
+    "rest-api",
+    "songs"
+  ],
+  "author": "Dilnaz Nurmaganova",
+  "license": "ISC"
+}

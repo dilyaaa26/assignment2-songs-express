@@ -1,0 +1,56 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "genre": "Alternative Rock",
+    "durationSec": 240,
+    "createdAt": "2026-12-10T10:00:00.000Z",
+    "updatedAt": "2026-12-10T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Daddy Issues",
+    "artist": "The Neighbourhood",
+    "genre": "Alternative Rock",
+    "durationSec": 260,
+    "createdAt": "2026-12-11T12:30:00.000Z",
+    "updatedAt": "2026-12-11T12:30:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Synth-pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-12T09:15:00.000Z",
+    "updatedAt": "2026-12-12T09:15:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "genre": "R&B",
+    "durationSec": 230,
+    "createdAt": "2026-12-13T14:20:00.000Z",
+    "updatedAt": "2026-12-13T14:20:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "Mockingbird",
+    "artist": "Eminem",
+    "genre": "Hip-Hop",
+    "durationSec": 250,
+    "createdAt": "2026-12-14T18:45:00.000Z",
+    "updatedAt": "2026-12-14T18:45:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111106",
+    "title": "Midnight City",
+    "artist": "M83",
+    "genre": "Electronic",
+    "durationSec": 243,
+    "createdAt": "2026-12-15T11:10:00.000Z",
+    "updatedAt": "2026-12-15T11:10:00.000Z"
+  }
+]
