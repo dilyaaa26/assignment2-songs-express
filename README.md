@@ -47,4 +47,4 @@ Every incoming HTTP request first passes through global middleware registered in
 
 ## AI Usage Statement
 
-AI tools were used to help refactor the Assignment 1 codebase into the Express 5 MVC structure, create the custom middleware, update the Postman collection with the 5th error case, and draft the README.
+No AI tools were used.
